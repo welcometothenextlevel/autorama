@@ -1,0 +1,44 @@
+STOCK PHOTO CREDITS (temporary photos until the client sends his own)
+=====================================================================
+
+All five photos come from Pexels and are used under the Pexels License
+(free to use, no attribution required, https://www.pexels.com/license/).
+We credit the photographers anyway. Each <img> using one of these is marked
+data-stock="true" in index.html with a "TODO: replace with the client's own photo" comment.
+
+Unsplash was checked first; its search could not be used from this setup, so
+all five slots were filled from Pexels.
+
+under-the-hood.jpg  (+ under-the-hood-600/1000 .webp/.jpg)
+  Photographer: Sergey Meshkov
+  Source: https://www.pexels.com/photo/man-in-black-crew-neck-t-shirt-fixing-a-car-8478275/
+  License: Pexels License
+  Edits: cropped to a vertical frame around the mechanic, resized.
+
+brakes.jpg  (+ brakes-400/700 .webp/.jpg)
+  Photographer: Gustavo Fring
+  Source: https://www.pexels.com/photo/a-close-up-shot-of-a-vehicle-disc-brake-6870299/
+  License: Pexels License
+  Edits: resized.
+
+battery.jpg  (+ battery-400/700 .webp/.jpg)
+  Photographer: Daniel @ bestjumpstarterreview.com
+  Source: https://www.pexels.com/photo/man-holding-clips-in-front-of-a-car-engine-5572265/
+  License: Pexels License
+  Edits: cropped on the left to remove a model badge printed on the engine cover, resized.
+
+diagnostics.jpg  (+ diagnostics-400/700 .webp/.jpg)
+  Photographer: Jose Ricardo Barraza Morachis
+  Source: https://www.pexels.com/photo/close-up-of-mechanic-with-tablet-4116198/
+  License: Pexels License
+  Edits: the small brand name printed on the scan tool was blurred, resized.
+
+oil-change.jpg  (+ oil-change-400/700 .webp/.jpg)
+  Photographer: Gustavo Fring
+  Source: https://www.pexels.com/photo/person-checking-the-oil-of-an-engine-6870297/
+  License: Pexels License
+  Edits: resized.
+  Note: this one shows the oil being checked with the dipstick. The "oil pouring"
+  photos found all showed a branded oil bottle (not allowed), so they were skipped.
+
+No slot was left empty.
